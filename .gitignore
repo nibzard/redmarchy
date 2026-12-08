@@ -1,0 +1,41 @@
+# Private backups, firmware, blobs, credentials, and raw device dumps
+private/
+backups/
+firmware/
+blobs/
+credentials/
+*.key
+*.pem
+.env
+.env.*
+
+# Build outputs, fetched sources, caches, and disk/boot images
+build/
+out/
+dist/
+work/
+sources/
+downloads/
+cache/
+*.img
+*.img.gz
+*.img.zst
+*.tar
+*.tar.gz
+*.tar.zst
+*.xz
+*.zip
+*.tgz
+*.bin
+*.raw
+
+# Runtime logs and hardware controller locks
+logs/
+.locks/
+
+# Editor, OS, and Python caches
+.DS_Store
+*.swp
+*~
+__pycache__/
+.venv/

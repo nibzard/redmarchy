@@ -1,0 +1,36 @@
+{
+  "repositories": [
+    {
+      "name": "dizi-bringup",
+      "role": "primary",
+      "url": "https://github.com/g8row/dizi-bringup.git",
+      "notes": "Redmi Pad Pro (dizi) Linux bring-up reference"
+    },
+    {
+      "name": "omarchy-on-xiaomi-pad-9-pro",
+      "role": "secondary",
+      "url": "https://github.com/nervouna/omarchy-on-xiaomi-pad-9-pro.git",
+      "notes": "Omarchy port architecture reference (uses init_boot; do not flash directly)"
+    },
+    {
+      "name": "mesa-for-android-container",
+      "role": "secondary",
+      "url": "https://github.com/lfdevs/mesa-for-android-container.git",
+      "notes": "Mesa/Adreno graphics integration reference"
+    },
+    {
+      "name": "omarchy",
+      "role": "secondary",
+      "url": "https://github.com/omacom/omarchy.git",
+      "notes": "Upstream Omarchy Linux distribution configuration"
+    }
+  ],
+  "documentation": [
+    {
+      "name": "pipa-multiboot",
+      "role": "secondary",
+      "url": "https://rr1111.github.io/pipa-linux-wiki/guides/5-linux-android-multiboot/",
+      "notes": "Xiaomi Pad 6 dual-boot architecture reference"
+    }
+  ]
+}
